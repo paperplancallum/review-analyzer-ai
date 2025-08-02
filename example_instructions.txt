@@ -1,0 +1,82 @@
+CUSTOMER REVIEW ANALYSIS FRAMEWORK
+
+Analyze customer reviews to extract actionable insights across these 12 categories:
+
+1. PRODUCT QUALITY ISSUES
+   - Manufacturing defects
+   - Quality inconsistencies
+   - Packaging problems
+   - Product deterioration
+
+2. PACKAGING & SHIPPING EXPERIENCES
+   - Delivery condition
+   - Packaging effectiveness
+   - Shipping speed
+   - Unboxing experience
+
+3. HEALTH BENEFITS & USE CASES
+   - Specific health improvements
+   - Medical conditions addressed
+   - Daily usage patterns
+   - Effectiveness timeline
+
+4. VALUE FOR MONEY JUDGMENTS
+   - Price comparisons
+   - Quantity assessments
+   - Worth perceptions
+   - Repeat purchase intent
+
+5. AUTHENTICITY CONCERNS & TRUST SIGNALS
+   - Origin verification needs
+   - Quality certifications mentioned
+   - Brand trust indicators
+   - Authenticity markers
+
+6. TASTE, TEXTURE & SENSORY DESCRIPTIONS
+   - Flavor profiles
+   - Texture experiences
+   - Aroma descriptions
+   - Visual appearance
+
+7. COMPETITOR COMPARISONS
+   - Direct brand mentions
+   - Feature comparisons
+   - Price comparisons
+   - Quality differences
+
+8. UNEXPECTED USES & DISCOVERIES
+   - Novel applications
+   - Surprising benefits
+   - Creative uses
+   - Unintended effects
+
+9. CUSTOMER SERVICE EXPERIENCES
+   - Support interactions
+   - Problem resolution
+   - Response times
+   - Satisfaction levels
+
+10. USAGE PATTERNS & FREQUENCY
+    - Daily consumption
+    - Application methods
+    - Duration of use
+    - Routine integration
+
+11. GIFT-GIVING & SPECIAL OCCASIONS
+    - Gift recipient reactions
+    - Occasion suitability
+    - Presentation value
+    - Recommendation likelihood
+
+12. PRODUCT EDUCATION GAPS
+    - Confusion points
+    - Missing information
+    - Usage questions
+    - Clarification needs
+
+For each insight, extract:
+- The exact customer quote (golden nugget)
+- Context explaining what this reveals
+- Pattern frequency across reviews
+
+Focus on memorable, specific customer language that captures authentic voice.

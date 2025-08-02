@@ -30,13 +30,28 @@ A powerful Streamlit web application that analyzes customer reviews using OpenAI
 - **Beautiful Reports**: Well-formatted output with boxed display for easy reading
 - **Export Options**: Copy results directly or save as formatted text
 
+## Live Demo
+
+🚀 **[Try the app on Streamlit Community Cloud](https://review-analyzer-ai.streamlit.app/)**
+
 ## Prerequisites
 
 - Python 3.8 or higher
 - OpenAI API key with GPT-4 access
 - Excel files with customer reviews
 
-## Installation
+## Deployment Options
+
+### Option 1: Deploy on Streamlit Community Cloud (Recommended)
+
+1. Fork this repository to your GitHub account
+2. Sign up for free at [share.streamlit.io](https://share.streamlit.io)
+3. Click "New app" and select your forked repository
+4. Set the main file path to `app.py`
+5. Click "Deploy"
+6. Once deployed, enter your OpenAI API key in the sidebar to start analyzing
+
+### Option 2: Run Locally
 
 1. Clone the repository:
 ```bash
